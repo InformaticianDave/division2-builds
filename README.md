@@ -10,4 +10,4 @@ To add one by hand, copy `builds/_template/`.
 
 | Build | Role | Core attributes | Main weapon | Updated |
 | --- | --- | --- | --- | --- |
-| [Negotiator's Dilemma Escalation](builds/negotiators-dilemma-escalation/README.md) | Ranged critical hit DPS | 6 red | Malinois | 2027-01-01 |
+| [Negotiator Dilemma DPS Ranger](builds/negotiator-dilemma-dps-ranger/README.md) | Ranged critical hit DPS, Escalation only | 6 red | Malinois | 2027-01-01 |

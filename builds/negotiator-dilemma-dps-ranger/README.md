@@ -1,4 +1,4 @@
-# Negotiator's Dilemma Escalation (working title)
+# Negotiator Dilemma DPS Ranger
 
 - **Role:** Critical hit DPS, played from range
 - **Activity:** Escalation only, with the Core Build directive
