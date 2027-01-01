@@ -1,4 +1,4 @@
-# Field General Bulwark Tank
+# Field General Tank
 
 - **Role:** Tank
 - **Activity:** Legendary and Escalation

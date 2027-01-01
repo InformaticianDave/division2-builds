@@ -1,6 +1,6 @@
 # Prima Donna Ember Engine (working title)
 
-- **Role:** DPS, six red cores
+- **Role:** Headshot DPS, all red
 - **Specialization:** Sharpshooter
 - **Source:** A frame from another player's video. The link and credit are
   still to be added.
@@ -8,15 +8,16 @@
 
 ## Weapons
 
-| Slot | Weapon | Notes |
-| --- | --- | --- |
-| Primary | Lichtenberg | Not named in the video text; identified from its look and talent icon |
-| Secondary | Prima Donna (exotic) | |
-| Sidearm | Quickstep | Not named in the video text; identified from its look and talent icon |
+| Slot | Weapon |
+| --- | --- |
+| Primary | Prima Donna (exotic) |
+| Secondary | Lichtenberg |
+| Sidearm | Quickstep |
 
 ## Gear
 
-All six pieces have a red (weapon damage) core.
+All six pieces have a red (weapon damage) core, with headshot damage on
+everything.
 
 | Slot | Item |
 | --- | --- |
@@ -35,6 +36,9 @@ All six pieces have a red (weapon damage) core.
 | Pulse | Remote |
 
 ## Stats in the video frame
+
+The frame has the Lichtenberg in the first weapon slot, so the primary damage,
+RPM and magazine may be for that weapon.
 
 | Stat | Value |
 | --- | --- |

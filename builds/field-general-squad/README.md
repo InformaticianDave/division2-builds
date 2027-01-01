@@ -9,7 +9,7 @@ their buffs in one squad.
 
 | Build | Role |
 | --- | --- |
-| [Bulwark Tank](../field-general-bulwark-tank/README.md) | Tank |
+| [Tank](../field-general-tank/README.md) | Tank |
 | [Survivalist Healer](../field-general-survivalist-healer/README.md) | Healer |
 | [Status Crowd Control](../field-general-status-crowd-control/README.md) | Status crowd control |
 | [Pestilence DPS](../field-general-pestilence-dps/README.md) | DPS |
@@ -26,6 +26,21 @@ Cover and armor kits on marked kills.
 | 4-piece (Helping Hand) | The last enemy damaged by each ally is marked. You deal +40% Amplified Damage to marked enemies. A marked kill gives allies +10% Skill Efficiency per your Skill Tier, bonus armor equal to 200% of your Total Armor, and +30% Damage to Targets Out of Cover for 10s. Generates an armor kit for you and allies every 60s. |
 | Chest talent | Damage to Targets Out of Cover bonus 30% → 45% |
 | Backpack talent | Armor kit timer 60s → 30s |
+
+## Where the Skill Tiers come from
+
+- Each Skill Tier (yellow) core on a prototype (purple) piece gives 1.5.
+- Each Skill Tier core on an exotic gives 1.
+- The Field General 3-piece bonus gives +1.
+- The Technician specialization gives +1.
+- Skill Tier is capped at 6.
+
+| Build | Prototype cores | Exotic cores | 3-piece | Technician | Skill Tier |
+| --- | --- | --- | --- | --- | --- |
+| Tank | 2 × 1.5 = 3 | | +1 | +1 | 5 |
+| Healer | 3 × 1.5 = 4.5 | 1 (Birdie's Quick Fix) | +1 | Not needed | 6.5, capped at 6 |
+| Status | 2 × 1.5 = 3 | 1 (Vile) | +1 | +1 | 6 |
+| DPS | 2 × 1.5 = 3 | 1 (BTSU Datagloves) | +1 | +1 | 6 |
 
 ## All four builds in one squad
 
