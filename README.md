@@ -17,6 +17,7 @@ To add one by hand, copy `builds/_template/`.
 | [Field General Survivalist Healer](builds/field-general-survivalist-healer/README.md) | Healer, Legendary and Escalation | 4 yellow, 1 blue, 1 red | Scorpio | 2027-01-01 |
 | [Field General Status Crowd Control](builds/field-general-status-crowd-control/README.md) | Status crowd control, Legendary and Escalation | 3 yellow, 2 red, 1 blue | Exotic of your choice | 2027-01-01 |
 | [Field General Pestilence DPS](builds/field-general-pestilence-dps/README.md) | DPS, Legendary and Escalation | 3 yellow, 2 blue, 1 red | Pestilence | 2027-01-01 |
+| [Prima Donna Ember Engine](builds/prima-donna-ember-engine/README.md) | DPS (working title, from a video) | 6 red | Prima Donna | 2027-01-01 |
 
 ## Squads
 
