@@ -1,1 +1,12 @@
 # division2-builds
+
+A collection of builds for Tom Clancy's The Division 2.
+
+Each build has its own folder in `builds/`, holding a `README.md` with the
+build written out and a `screenshots/` folder with the original images.
+To add one by hand, copy `builds/_template/`.
+
+## Builds
+
+| Build | Role | Core attributes | Main weapon | Updated |
+| --- | --- | --- | --- | --- |
