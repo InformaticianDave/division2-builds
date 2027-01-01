@@ -12,7 +12,7 @@ from the Core Build directive.
 
 | Slot | Weapon | Talent | Prototype augment |
 | --- | --- | --- | --- |
-| Primary | The Dare or Blue Screen | Perfect Flatline on The Dare | |
+| Primary | The Dare or Bluescreen | Perfect Flatline on The Dare | |
 | Secondary | Lefty or Caduceus (exotic) | | |
 | Sidearm | Quickstep | | Quantum |
 
