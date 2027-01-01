@@ -2,7 +2,7 @@
 
 - **Role:** Critical hit DPS, played from range
 - **Activity:** Escalation only, with the Core Build directive
-- **Specialization:** Demolitionist (read from the screenshot)
+- **Specialization:** Demolitionist
 - **Updated:** 2027-01-01
 
 ## Targets
@@ -27,7 +27,7 @@ All six pieces have a red (weapon damage) core.
 | --- | --- | --- | --- |
 | Mask | Visionario | Optimal range, critical hit damage | Paradox |
 | Backpack | Negotiator's Dilemma | Critical hit damage | Paradox |
-| Chest | The Sacrifice | Critical hit damage | Paradox |
+| Chest | The Sacrifice | Critical hit damage | Paradox or Echo |
 | Gloves | Negotiator's Dilemma | Critical hit damage | Paradox |
 | Holster | Negotiator's Dilemma | Critical hit damage | Paradox |
 | Kneepads | Negotiator's Dilemma | Critical hit damage | Paradox |
@@ -37,6 +37,10 @@ All six pieces have a red (weapon damage) core.
 - Chest: Equalizer in place of The Sacrifice.
 - Chest and kneepads: Negotiator's Dilemma chest with Turmoil kneepads.
   This keeps four Negotiator's Dilemma pieces.
+
+## Skills
+
+Any two skills you are comfortable with.
 
 ## Stats in the screenshot
 
