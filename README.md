@@ -11,3 +11,4 @@ To add one by hand, copy `builds/_template/`.
 | Build | Role | Core attributes | Main weapon | Updated |
 | --- | --- | --- | --- | --- |
 | [Negotiator Dilemma DPS Ranger](builds/negotiator-dilemma-dps-ranger/README.md) | Ranged critical hit DPS, Escalation only | 6 red | Malinois | 2027-01-01 |
+| [Aces and Eights Pristine Build](builds/aces-and-eights-pristine-build/README.md) | Ranged rifle critical hit DPS, Escalation only | 6 red | Quartermaster | 2027-01-01 |
